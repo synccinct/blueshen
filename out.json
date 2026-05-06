@@ -1,0 +1,18 @@
+{
+    "strategy_status": "Completed",
+    "red_ocean_baseline": {
+        "Expensive_Legacy_Feature": 9,
+        "Redundant_Middleman": 8,
+        "Over_Served_Feature": 7,
+        "Complex_Onboarding": 6,
+        "Core_Value_Prop": 4
+    },
+    "blue_ocean_curve": {
+        "Over_Served_Feature": 3.5,
+        "Complex_Onboarding": 1.2,
+        "Core_Value_Prop": 8.0,
+        "New_Adjacent_Value": 9,
+        "Untapped_Emotional_Appeal": 8
+    },a
+    "strategic_narrative": "Path 1 indicates high crossover with adjacent industries."
+}

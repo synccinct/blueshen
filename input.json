@@ -1,0 +1,20 @@
+{
+  "variables": {
+    "industry_target": "YOUR_INDUSTRY_HERE",
+    "competitor_domain": "competitor.com",
+    "adjacent_industry_1": "ADJACENT_INDUSTRY_1",
+    "adjacent_industry_2": "ADJACENT_INDUSTRY_2"
+  },
+  "dorks": {
+    "baseline_reports": "intitle:\"industry report\" OR intitle:\"market analysis\" \"{industry_target}\" filetype:pdf",
+    "pain_points": "site:reddit.com OR site:trustpilot.com \"{industry_target}\" (\"overrated\" OR \"waste of money\" OR \"hate\" OR \"annoying\" OR \"frustrating\")",
+    "unmet_needs": "site:reddit.com OR site:quora.com \"{industry_target}\" (\"I wish\" OR \"needs more\" OR \"why don't they\" OR \"missing\")",
+    "orthogonal_inspiration": "intitle:\"innovation in\" (\"{adjacent_industry_1}\" OR \"{adjacent_industry_2}\") -\"{industry_target}\" filetype:pdf",
+    "path_1_alternatives": "\"alternatives to\" \"{industry_target}\" OR related:{competitor_domain} -site:{competitor_domain}",
+    "path_2_strategic_groups": "intitle:\"pricing strategy\" \"{industry_target}\" (\"luxury\" OR \"premium\" OR \"budget\" OR \"discount\")",
+    "path_3_buyer_chain": "\"customer journey\" OR \"buyer persona\" \"{industry_target}\" filetype:pdf",
+    "path_4_complementary": "site:reddit.com OR site:quora.com \"{industry_target}\" (\"before using\" OR \"after using\" OR \"logistics\" OR \"headache\")",
+    "path_5_appeal": "intitle:\"brand positioning\" \"{industry_target}\" (\"utilitarian\" OR \"emotional connection\" OR \"functional\")",
+    "path_6_trends": "intitle:\"emerging trends\" \"{industry_target}\" (2026 OR 2027) filetype:pdf"
+  }
+}
